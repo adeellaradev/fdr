@@ -1,0 +1,45 @@
+code,name,is_inbound,is_return,carrier_type,logo,status,tracking_url
+COMBINE,Combine,N,N,,,Active,
+FDXE,FEDEX (FedEx Express),Y,N,,fdx.png,Active,https://www.fedex.com/fedextrack/?trknbr=[TrackingNo]
+LTL,LTL (Less-Than-Truckload),Y,Y,LTL,ltl_carrier.png,Active,
+OTHER,OTHER,Y,Y,,,Active,
+POST,USPS (US Postal Service),Y,Y,,usps.png,Active,http://trkcnfrm1.smi.usps.com/PTSInternetWeb/InterLabelInquiry.do?origTrackNum=[TrackingNo]
+UPS,UPS (United Parcel Service),Y,Y,,ups.png,Active,http://wwwapps.ups.com/WebTracking/processInputRequest?HTMLVersion=5.0&loc=en_US&Requester=UPSHome&tracknum=[TrackingNo]&AgreeToTermsAndConditions=yes&track.x=9&track.y=10
+PICKUP,PICKUP (Pickup),N,N,,,Active,
+UPSSP,UPS SurePost,N,N,,ups.png,Active,http://wwwapps.ups.com/WebTracking/processInputRequest?HTMLVersion=5.0&loc=en_US&Requester=UPSHome&tracknum=[TrackingNo]&AgreeToTermsAndConditions=yes&track.x=9&track.y=10
+REWORK,REWORK,N,N,,,Active,
+20 Container,20 Container  Cu. Ft.,Y,N,,,Active,
+40 Container,40 Container  Cu. Ft.,Y,N,,,Active,
+TBR,To Be Routed,N,N,,,Active,
+DPD,DPD,Y,N,Small Parcel,dpd.jpg,Active,https://www.dpd.co.uk/apps/tracking/?reference=[TrackingNo]
+RM,Royal Mail,Y,N,Small Parcel,royalmail.png,Active,https://www.royalmail.com/track-your-item#/tracking-results/[TrackingNo]
+SPG,Spring Global,Y,N,Small Parcel,,Active,
+BULLET,Bullet Express,Y,N,LTL,,Active,
+XDP,XDP,Y,N,Small Parcel,,Active,http://www.xdp.co.uk/track.php?c=[TrackingNo]&code=[ShipToZipcode]
+PF,Parcel Force,Y,N,Small Parcel,,Active,http://www.parcelforce.com/track-trace?trackNumber=[TrackingNo]
+SN,Stuart Nicol Transport,Y,N,LTL,,Active,
+MRM,MRM,Y,N,,,Active,
+KN,Kuehne and Nagel,Y,N,LTL,,Active,
+FDXG,FEDEX (FedEx Ground),Y,N,,fdx.png,Active,https://www.fedex.com/fedextrack/?trknbr=[TrackingNo]
+UPSIP,UPS i-parcel,Y,N,Small Parcel,ups.png,Active,
+DHL,DHL,Y,N,Small Parcel,dhl.png,Active,https://www.dhl.com/en/express/tracking.html?AWB=[TrackingNo]&brand=DHL
+PDL,PD Logistics,Y,N,LTL,,Active,
+YODEL,Yodel,Y,N,Small Parcel,,Active,
+UKM,UKMail,Y,N,Small Parcel,,Active,
+WHTL,WHISTL,Y,N,Small Parcel,,Active,
+PUROLATOR,Purolator,N,N,,,Active,
+ASENDIA,Asendia,Y,N,,,Active,https://tracking.asendia.com/tracking/[TrackingNo]
+FDXSMARTPOST,FedEx SmartPost,Y,N,,fdx.png,Active,https://www.fedex.com/fedextrack/?trknbr=[TrackingNo]
+BP,Bpost,Y,N,,,Active,https://track.landmarkglobal.com/?trck=[TrackingNo]
+DX,DX,Y,N,,,Active,https://www.dxdelivery.com/consumer/my-tracking/?tn=[TrackingNo]&tpc=[ShipToZipcode]
+FTL,Full-Truckload,Y,N,LTL,,Active,
+TUFF,Tuffnells,Y,N,Small Parcel,,Active,
+CANADAPOST,Canada Post,Y,N,Small Parcel,canadapost.png,Active,
+MAILPAK,MailPak Standard,Y,N,,,Active,
+DELIVERY,DELIVERY,Y,N,,,Active,
+HERMES,My Hermes,Y,N,,,Active,
+ASENDIAPRONTO,Ascendia Pronto,Y,N,,,Active,https://uktracking.asendia.com/tracking.php?ref=[TrackingNo]&submit=#
+SHIPA,Shipa,Y,N,,,Active,
+AGL,AGL Courier ,Y,N,,,Active,
+DHLE,DHL eCommerce,Y,N,,dhl.png,Active,https://webtrack.dhlglobalmail.com/orders?trackingNumber=[TrackingNo]
+FREIGHT,Freight,Y,N,,,Active,

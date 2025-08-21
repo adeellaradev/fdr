@@ -1,0 +1,7 @@
+code,name,format,sort_id,status
+EST,Eastern Standard Time,America/New_York,1,active
+PST,Pacific Standard Time,America/Los_Angeles,2,active
+GST,Gulf Standard Time,Asia/Dubai,3,active
+GMT,Greenwich Mean Time,Europe/London,4,active
+MST,Mountain Standard Time,America/Denver,5,active
+CST,Central Standard Time,America/Chicago,6,active

@@ -1,0 +1,9 @@
+name,date,next_reopen,send_alert,status
+New Year Day,1/1/2025 0:00,1/2/2025 0:00,1,active
+Memorial Day,5/26/2025 0:00,5/27/2025 0:00,1,active
+Independence Day,7/4/2025 0:00,7/5/2025 0:00,1,active
+Labor Day,9/1/2025 0:00,9/2/2025 0:00,0,active
+Thanksgiving Day 1,11/27/2025 0:00,11/28/2025 0:00,1,active
+Thanksgiving Day 2,11/28/2025 0:00,11/29/2025 0:00,1,active
+Christmas Day,12/25/2025 0:00,12/26/2025 0:00,1,active
+New Year Day,1/1/2026 0:00,1/2/2026 0:00,1,active

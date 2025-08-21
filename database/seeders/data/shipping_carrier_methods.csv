@@ -1,0 +1,266 @@
+carrier_code,service_code,service_description,ref1,ref2,ref3,status
+COMBINE,COMBINELTL,Combine,,,,Active
+LTL,LTLCLIENT,LTL - Client arranges Pickup,,,,Active
+LTL,LTL3LINX,LTL - 3LINX Ships by Best Carrier,,,,Active
+OTHER,OTHER,Other Carrier,,,,Active
+PICKUP,CUSTPICKUP,Customer Pickup,,,,Active
+FDXG,FDXGROUND,FedEx Ground,,,,Active
+FDXE,FDX2DAY,FedEx 2-Day,,,,Active
+FDXE,FDXOVR1ST,FedEx First Overnight,,,,Active
+FDXE,FDXINTLECON,FedEx Express Intl Economy,,,,Active
+FDXE,FDXOVPTY,FedEx Priority Overnight,,,,Active
+FDXE,FDXSAVR,FedEx Express Saver,,,,Active
+FDXG,FDXGROUNDH,FedEx Ground Home Delivery,,,,Active
+FDXE,FDXOVRSTD,FedEx Standard Overnight,,,,Active
+FDXE,FDXINTL1ST,FedEx International First,,,,Active
+POST,POSTEMS,USPS Express Mail Domestic,,,,Active
+POST,POSTFCPINTL,USPS First Class International,,,,Active
+POST,POSTPM,USPS Priority Mail Domestic,,,,Active
+POST,POSTPMINTL,USPS Priority Mail International,,,,Active
+UPS,UPS1DAY,UPS Next Day Air,,,,Active
+UPS,UPS1DAYAM,UPS Next Day Air Early AM,,,,Active
+UPS,UPS1DAYAMSAT,UPS Next Day Air Early AM Saturday,,,,Active
+UPS,UPS1DAYSAT,UPS Next Day Air Saturday,,,,Active
+UPS,UPS1DAYSAVER,UPS Next Day Air Saver,,,,Active
+UPS,UPS2DAY,UPS 2nd Day Air,,,,Active
+UPS,UPS2DAYAM,UPS 2nd Day Air AM,,,,Active
+UPS,UPS2DAYSAT,UPS 2nd Day Air Saturday,,,,Active
+UPS,UPS3DAY,UPS 3 Day Select,,,,Active
+UPS,UPSGROUND,UPS Ground,,,,Active
+UPS,UPSINTLSAVER,UPS INTL Saver,,,,Active
+UPS,UPSINTLSTD,UPS INTL Standard,,,,Active
+UPS,UPSINTLXPD,UPS INTL Expedited,,,,Active
+UPS,UPSINTLXPR,UPS INTL Express,,,,Active
+UPS,UPSINTLXPRP,UPS INTL Express Plus,,,,Active
+POST,POSTEMSINTL,USPS Express Mail International,,,,Active
+FDXE,FDXINTLPTY,FedEx International Priority,,,,Active
+POST,POSTPMFS,USPS Small Flat Rate Box,,,,Active
+POST,POSTPMFM,USPS Medium Flat RateBox,,,,Active
+POST,POSTPMFL,USPS Large Flat Rate Box,,,,Active
+POST,POSTPMFD,USPS DVD Flat Rate Box,,,,Active
+POST,POSTPMFLV,USPS Large Video Flat Rate Box,,,,Active
+POST,POSTPMRRA,USPS Regional Box A,,,,Active
+POST,POSTPMRRB,USPS Regional Box B,,,,Active
+POST,POSTPMRRC,USPS Regional Box C,,,,Active
+REWORK,REWORK,Rework,,,,Active
+POST,POSTSP,USPS Standard Post,,,,Active
+POST,POSTPS,USPS Parcel Select,,,,Active
+TBR,TBR3LINX,To Be Routed 3LINX,,,,Active
+TBR,TBRCLIENT,To Be Routed Client,,,,Active
+FDXE,FDXOVRSTDC,FedEx Standard Overnight,,,,Active
+UPS,UPS2DAYC,UPS 2nd Day Air Collect,,,,Active
+UPS,UPS1DAYC,UPS Next Day Air Collect,,,,Active
+UPS,UPS1DAYSAVERC,UPS Next Day Air Saver Collect,,,,Active
+UPS,UPS3DAYC,UPS 3 Day Select Collect,,,,Active
+UPS,UPSGROUNDC,UPS Ground Collect,,,,Active
+FDXSMARTPOST,FDXSMARTPOST,FedEx SmartPost,,,,Active
+UPSSP,UPSSUREPOST,UPS Sure Post,,,,Active
+RM,RM24,Royal Mail  - 24,,,,Active
+RM,RM48,Royal Mail  - 48,,,,Active
+RM,RMTRK24,Royal Mail  - Tracked 24,,,,Active
+SPG,SPGPAKPLUS,Spring Global - Spring Packet Plus,,,,Active
+BULLET,BULLETSTD,Bullet Express - Standard,,,,Active
+RM,RMTRK48,Royal Mail  - Tracked 48,,,,Active
+RM,RMSD1DAY1PM,Royal Mail  - SD Next Day Guaranteed 1pm,,,,Active
+RM,RMSD1DAY1PM1000,Royal Mail  - SD Next Day Guaranteed 1pm (£1000),,,,Active
+RM,RMSIGNEDFOR,Royal Mail - Signed For,,,,Active
+PF,PFEXP9AM,Parcelforce - Express 9am,,,,Active
+PF,PFEXP10AM,Parcelforce - Express 10am,,,,Active
+PF,PFEXPAM,Parcelforce - Express AM,,,,Active
+PF,PFEXP24,Parcelforce - Express 24,,,,Active
+PF,PFEXP48,Parcelforce - Express 48,,,,Active
+PF,PFEXP48L,Parcelforce - Express 48 Large,,,,Active
+PF,PFEPB,Parcelforce - Euro Priority Business,,,,Active
+PF,PFEXP24SAT,Parcelforce - Express 24 Saturday,,,,Active
+RM,RMINTLSIGNED,Royal Mail - International Business Parcels Signed,,,,Active
+RM,RMINTLTRK,Royal Mail - International Business Parcels Tracked,,,,Active
+RM,RMINTLTRKSIGNED,Royal Mail - International Business Parcels Tracked & Signed,,,,Active
+RM,RMINTL,Royal Mail - International Business Parcels Untracked,,,,Active
+SN,SNOVERNIGHT,Stuart Nicol Transport - Overnight,,,,Active
+20 Container,20 Container,20 Ft. Container,,,,Active
+40 Container,40 Container,40 Ft. Container,,,,Active
+MRM,MRMSAMEDAY,MRM - Same Day,,,,Active
+KN,KNINTL,Kuehne and Nagel - International Pallet,,,,Active
+MRM,MRMTIMED,MRM - Timed Delivery,,,,Active
+MRM,MRMSAT,MRM - Saturday Delivery,,,,Active
+SN,SNTIMED,Stuart Nicol Transport - Timed Delivery,,,,Active
+SN,SNSAT,Stuart Nicol Transport - Saturday Delivery,,,,Active
+SN,SNINTL,Stuart Nicol Transport - International,,,,Active
+BULLET,BULLETTIMED,Bullet Express - Timed Delivery,,,,Active
+BULLET,BULLETSAT,Bullet Express - Saturday Delivery,,,,Active
+BULLET,BULLETINTL,Bullet Express - International,,,,Active
+SN,SNINTLTIMED,Stuart Nicol Transport - International Timed,,,,Active
+SN,BULLETINTLTIMED,Bullet Express - International Timed,,,,Active
+SPG,SPGPARCEL,Spring Global - Parcel,,,,Active
+UPSIP,UPSIPSELECT,UPS i-Parcel Select,,,,Active
+SPG,SPGXP,Spring - Express,,,,Active
+SPG,SPGXTRA,Spring - Spring Extra,,,,Active
+SPG,SPGPKT,Spring - Packet,,,,Active
+SPG,SPGPKTL,Spring - Packet Light,,,,Active
+DHL,DHLECO,DHL - Economy Select,,,,Active
+PDL,PDLINTL,PD Logistics - International,,,,Active
+PDL,PDLINTLTIMED,PD Logistics - International Timed,,,,Active
+YODEL,YODELH24,Yodel - Home 24,,,,Active
+YODEL,YODELH48,Yodel - Home 48,,,,Active
+YODEL,YODELH72,Yodel - Home 72,,,,Active
+UKM,UKM48,UKMail - 48 Hours,,,,Active
+UKM,UKM72,UKMail - 72 Hours,,,,Active
+UKM,UKM24PM,UKMail - Afternoon,,,,Active
+UKM,UKM24,UKMail - Next Day,,,,Active
+UKM,UKM9AM,UKMail - Next Day 09:00,,,,Active
+UKM,UKM1030AM,UKMail - Next Day 10:30,,,,Active
+UKM,UKM12PM,UKMail - Next Day 12:00,,,,Active
+UKM,UKMPLT24,UKMail - Pallet 24Hr,,,,Active
+UKM,UKMSAT,UKMail - Saturday,,,,Active
+UKM,UKMSAT9AM,UKMail - Saturday 09:00,,,,Active
+UKM,UKMSAT1030AM,UKMail - Saturday 10:30,,,,Active
+UKM,UKMTIMED,UKMail - Timed Delivery,,,,Active
+WHTL,WHTLINSIGHT,WHISTL - Insight Postal - Part-tracked,,,,Active
+WHTL,WHTLTRACKED48,WHISTL - 48 Hours - Tracked,,,,Active
+WHTL,WHTLTRACKED48SIG,WHISTL - 48 Hours & Signed For - Tracked,,,,Active
+WHTL,WHTLTRACKED72,WHISTL - 72 Hours - Tracked,,,,Active
+WHTL,WHTLB2B48SIG,WHISTL - 48 Hours & Signed For - Tracked,,,,Active
+WHTL,WHTLNEXTDAY,WHISTL - 24 Hour - Tracked,,,,Active
+WHTL,WHTLNEXTDAYSIG,WHISTL - 24 Hour & Signed For - Tracked,,,,Active
+WHTL,WHTLB2B24,WHISTL - 24 Hour - Tracked,,,,Active
+WHTL,WHTLBY12,WHISTL - 24 Hour before 12pm - Tracked,,,,Active
+WHTL,WHTLBY12SIG,WHISTL - 24 Hour before 12pm & Signed For - Tracked,,,,Active
+WHTL,WHTLBY12SAT,WHISTL - 24 Hour before 12pm on a Saturday - Tracked,,,,Active
+WHTL,WHTLBY12SATSIG,WHISTL - 24 Hour before 12pm on a Saturday & Signed For - Tracked,,,,Active
+WHTL,WHTLSUNDAY,WHISTL - Sunday Delivery  - Tracked,,,,Active
+WHTL,WHTLSUNDAYSIG,WHISTL - Sunday Delivery & Signed For - Tracked,,,,Active
+WHTL,WHTLINTECONOMY,WHISTL - International Economy,,,,Active
+WHTL,WHTLINTSTANDARD,WHISTL - International Standard,,,,Active
+WHTL,WHTLINTSTANDARDROAD,WHISTL - International Standard - Road Service,,,,Active
+WHTL,WHTLINTPREMIUM,WHISTL - Express International,,,,Active
+PUROLATOR,PUROLATOR,Purolator,,,,Active
+UPS,UPSMIINTLPRIORITY,UPS  Mail Innovations  INTL - Priority,,,,Active
+UPS,UPSMI,UPSMI Domestic,,,,Active
+RM,RMINTLULL,Royal Mail - International Untracked Large Letter,,,,Active
+RM,RM48ULL,Royal Mail - Domestic 48 Untracked Large Letter,,,,Active
+RM,RM24ULL,Royal Mail - Domestic 24 Untracked Large Letter,,,,Active
+BP,BPMAXIDDP,MAXI DDP,,,,Active
+BP,BPMAXIDDU,MAXI DDU,,,,Active
+BP,BPMINIEU,MINI EU,,,,Active
+BP,BPMINIROW,MINI Rest of the World,,,,Active
+BP,BPINTLUNTRK,International Untracked,,,,Active
+BP,BPECOINTLULL,Economy Sorted,,,,Active
+BP,BPPINTLULL,Priority Sorted,,,,Active
+RM,RMTRKSIGNED48,Royal Mail - Tracked & Signed 48,,,,Active
+RM,RMTRKSIGNED24,Royal Mail - Tracked & Signed 24,,,,Active
+RM,RM24UL,Royal Mail - Domestic 24 Untracked Letter,,,,Active
+RM,RM48UL,Royal Mail - Domestic 48 Untracked Letter,,,,Active
+RM,RMINTLUL,Royal Mail - International Untracked Letter,,,,Active
+DHL,DHLEXPRESS,DHL - Express WorldWide,,,,Active
+DX,DX24SIGNED,DX - Next Day Signature,,,,Active
+DX,DX24LSAFE,DX - Next Day Leave Safe,,,,Active
+UKM,UKM24SIGNED,Next Day,,,,Active
+UKM,UKM48SIGNED,48 Hour,,,,Active
+UKM,UKM72SIGNED,48 Hour Plus,,,,Active
+UKM,UKMROADECON,Road Economy 204,,,,Active
+DPD,DPD1030AM,DPD - Next Day 10:30am,,,,Active
+DPD,DPD12PM,DPD - Next Day 12pm,,,,Active
+DPD,DPDINTL,DPD - Classic,,,,Active
+DPD,DPD24,DPD - Next Day,,,,Active
+DPD,DPDLIGHT24,DPD - Lightweight Next Day,,,,Active
+DPD,DPDSAT1030AM,DPD - Saturday 10:30am,,,,Active
+DPD,DPDSAT12PM,DPD - Saturday 12pm,,,,Active
+DPD,DPDSAT,DPD - Saturday,,,,Active
+DPD,DPDSUN,DPD - Sunday,,,,Active
+DPD,DPDSUN1030AM,DPD - Sunday 10:30am,,,,Active
+DPD,DPDSUN12PM,DPD - Sunday 12pm,,,,Active
+DPD,DPD48,DPD - Two Day,,,,Active
+DPD,DPDFREIGHTSAT12PM,DPD - Freight Saturday 12pm,,,,Active
+DPD,DPDFREIGHTSUN1030AM,DPD - Freight Sunday 10:30am,,,,Active
+DPD,DPDFREIGHTSUN12PM,DPD - Freight Sunday 12pm,,,,Active
+DPD,DPDFREIGHT24,DPD - Freight Next Day,,,,Active
+DPD,DPDSWAP48,DPD - Swap It Two Day,,,,Active
+DPD,DPDSWAP24,DPD - Swap It Next Day,,,,Active
+DPD,DPDSWAP12PM,DPD - Swap It Next Day 12pm,,,,Active
+DPD,DPDSWAP1030AM,DPD - Swap It Next Day 10:30am,,,,Active
+DPD,DPDSWAPSAT1030AM,DPD - Swap It Saturday 10:30am,,,,Active
+DPD,DPDSWAPSAT12PM,DPD - Swap It Saturday 12pm,,,,Active
+DPD,DPDSWAPSAT,DPD - Swap It Saturday,,,,Active
+DPD,DPDSWAPSUN,DPD - Swap It Sunday,,,,Active
+DPD,DPDSWAPSUN1030AM,DPD - Swap It Sunday 10:30am,,,,Active
+DPD,DPDSWAPSUN12PM,DPD - Swap It Sunday 12pm,,,,Active
+DPD,DPDSWAPAFTER,DPD - Swap It Afternoon,,,,Active
+DPD,DPDSWAPEVENING,DPD - Swap It Evening,,,,Active
+DPD,DPDSWAPTIMED,DPD - Swap It Timed,,,,Active
+DPD,DPDREVERSE48,DPD - Reverse It Two Day,,,,Active
+DPD,DPDREVERSE24,DPD - Reverse It Next Day,,,,Active
+TUFF,TUFF48,Tuffnells - 2 Day Service,,,,Active
+TUFF,TUFFINTL72,Tuffnells - 3 Day Offshore,,,,Active
+TUFF,TUFF72,Tuffnells - 3 Day Service,,,,Active
+TUFF,TUFF24,Tuffnells - Next Day,,,,Active
+TUFF,TUFF1030AM,Tuffnells - Next Day Before 10:30,,,,Active
+TUFF,TUFF12PM,Tuffnells - Next Day Before Noon,,,,Active
+TUFF,TUFFSAT,Tuffnells - Saturday,,,,Active
+RM,RMTRK48-HVY,Royal Mail - Tracked 48 Heavy,,,,Active
+CANADAPOST,CANPOSTPTY,Canada Post - Priority,,,,Active
+CANADAPOST,CANPOSTXPRPOST,Canada Post - Xpresspost,,,,Active
+CANADAPOST,CANPOSTPAREXPD,Canada Post - Expedited Parcel,,,,Active
+CANADAPOST,CANPOSTPARREG,Canada Post - Regular Parcel,,,,Active
+MAILPAK,MAILPAKSTD,MailPak Standard,,,,Active
+ASENDIA,ASNSGFEU,Asendia Standard Goods Flats EU,,,,Active
+ASENDIA,ASNSGFROW,Asendia Standard Goods Flats ROW,,,,Active
+ASENDIA,ASNSGL,Asendia Standard Goods Letter,,,,Active
+ASENDIA,ASNSGP,Asendia Standard Goods Packet,,,,Active
+ASENDIA,ASNTGB,Asendia Tracked Goods Boxable,,,,Active
+ASENDIA,ASNTGNB,Asendia Tracked Goods Non Boxable,,,,Active
+ASENDIAPRONTO,ASNPR,Pronto,,,,Active
+ASENDIAPRONTO,ASNECOM,Asendia WN Direct Deferred ECOM,,,,Active
+ASENDIAPRONTO,ASNINTL,Asendia WN Direct International Priority,,,,Active
+XDP,XDPOVERNIGHT,XDP - Overnight,,,,Active
+XDP,XDP72HR,XDP - 3-5 Day Service,,,,Active
+XDP,XDP1030,XDP - Parcel - 10:30am,,,,Active
+XDP,XDP12PM,XDP - Parcel - 12pm,,,,Active
+XDP,XDP9AM,XDP - Parcel - 9am,,,,Active
+XDP,XDPECO,XDP - Parcel - Economy,,,,Active
+XDP,XDPSAT,XDP - Parcel - Saturday Overnight,,,,Active
+XDP,XDP2MAN,XDP - Two Man Service,,,,Active
+DELIVERY,DELIVERSAMEDAY,Deliver Same Day,,,,Active
+DELIVERY,DELIVERNEXTDAY,Deliver Next Day,,,,Active
+HERMES,HMSTD48L,Hermes UK Standard 48,,,,Active
+HERMES,HMSTD48H,Hermes UK Standard 48,,,,Active
+HERMES,HMSTD24L,Hermes UK Standard 24,,,,Active
+HERMES,HMSTD24H,Hermes UK Standard 24,,,,Active
+HERMES,HMSTDSUNDAY,Hermes UK Standard Sunday,,,,Active
+HERMES,HMIRELAND,Hermes Northern Ireland,,,,Active
+HERMES,HMCHISLND,Hermes Channel Islands,,,,Active
+HERMES,HMIOM,Hermes Isle of Man,,,,Active
+HERMES,HMHI,Hermes Highlands & Islands,,,,Active
+HERMES,HMBFPO,Hermes British Forces PO,,,,Active
+HERMES,HMINTL,Hermes International,,,,Active
+RM,RMLBTRK24,Royal Mail - Letterbox Tracked 24,,,,Active
+RM,RMLBTRK48,Royal Mail - Letterbox Tracked 48,,,,Active
+DHL,DHLECODDP,Economy Select Delivered Duty Paid,,,,Active
+DHL,DHLEXPRESSDDP,Express Worldwide DDP,,,,Active
+DPD,DPDINTLDDP,INTL Delivered Duty Paid,,,,Active
+UPS,UPSINTLSAVERDDP,UPS INTL Saver Delivered Duty Paid,,,,Active
+UPS,UPSINTLSTDDDP,UPS INTL Standard Delivered Duty Paid,,,,Active
+UPS,UPSINTLXPDDDP,UPS INTL Expedited Delivered Duty Paid,,,,Active
+UPS,UPSINTLXPRDDP,UPS INTL Express Delivered Duty Paid,,,,Active
+UPS,UPSINTLXPRPDDP,UPS INTL Express Plus Delivered Duty Paid,,,,Active
+SHIPA,SHIPAOVR,Shipa Overnight,,,,Active
+AGL,AGLQA,AGL Qatar,,,,Active
+DPD,DPD48DDP,DPD - Two Day Delivered Duty Paid,,,,Active
+RM,RMINTLIOSS,Royal Mail - International Parcel IOSS,,,,Active
+POST,POSTGNDADV,USPS Ground Advantage,,,,Active
+FDXE,FDX2DAYAM,FedEx 2 Day AM,,,,Active
+FDXE,FDXINTLGND,FedEx International Ground,,,,Active
+FDXSMARTPOST,FDXSPPS,FedEx SmartPost Parcel Select,,,,Active
+FDXSMARTPOST,FDXSPPSLW,FedEx SmartPost Parcel Select Lightweight,,,,Active
+DHLE,DHLESMPEXP,DHL eCommerce - Small Parcel Expedited,,,,Active
+DHLE,DHLESMPEXPMAX,DHL eCommerce - Small Parcel Max,,,,Active
+DHLE,DHLESMPGND,DHL eCommerce - Small Parcel Ground,,,,Active
+FTL,FTL,Full-Truckload,,,,Active
+FDXE,FDX2DAY1RATE,FedEx 2-Day 1 Rate,,,,Active
+FREIGHT,ESTES,Estes Express,,,,Active
+FDXE,FDX2DAYSAT,FedEx 2-Day Saturday,,,,Active
+FDXE,FDX2DAY1RATESAT,FedEx 2-Day 1 Rate Saturday,,,,Active
+FDXE,FDXSAVRSAT,FedEx Express Saver Saturday,,,,Active
+FDXE,FDXSAVR1RATE,FedEx Express Saver 1 Rate,,,,Active
+FDXE,FDXSAVR1RATESAT,FedEx Express Saver 1 Rate Saturday,,,,Active
+FREIGHT,FREIGHTLTL,Freight LTL,,,,Active
+FREIGHT,FREIGHTFTL,Freight FTL,,,,Active

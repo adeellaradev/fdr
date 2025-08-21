@@ -1,0 +1,253 @@
+name,iso_code2,iso_code3,zone,sort_id,status
+Afghanistan,AF,AFG,,2,active
+Albania,AL,ALB,,4,active
+Algeria,DZ,DZA,,5,active
+Andorra,AD,AND,,6,active
+Angola,AO,AGO,,7,active
+Anguilla,AI,AIA,,8,active
+Antarctica,AQ,ATA,,9,active
+Antigua and Barbuda,AG,ATG,,10,active
+Argentina,AR,ARG,,11,active
+Armenia,AM,ARM,,12,active
+Aruba,AW,ABW,,13,active
+Australia,AU,AUS,,14,active
+Austria,AT,AUT,EU,15,active
+Azerbaijan,AZ,AZE,,16,active
+Bahamas,BS,BHS,,17,active
+Bahrain,BH,BHR,,18,active
+Bangladesh,BD,BGD,,19,active
+Barbados,BB,BRB,,20,active
+Belarus,BY,BLR,,21,active
+Belgium,BE,BEL,EU,22,active
+Belize,BZ,BLZ,,23,active
+Benin,BJ,BEN,,24,active
+Bermuda,BM,BMU,,25,active
+Bhutan,BT,BTN,,26,active
+Bolivia,BO,BOL,,27,active
+Bosnia and Herzegovina,BA,BIH,,29,active
+Botswana,BW,BWA,,30,active
+Bouvet Island,BV,BVT,,31,active
+Brazil,BR,BRA,,32,active
+British Indian Ocean Territory,IO,IOT,,33,active
+Brunei Darussalam,BN,BRN,,34,active
+Bulgaria,BG,BGR,EU,35,active
+Burkina Faso,BF,BFA,,36,active
+Burundi,BI,BDI,,37,active
+Cambodia,KH,KHM,,38,active
+Cameroon,CM,CMR,,39,active
+Canada,CA,CAN,,40,active
+Cape Verde,CV,CPV,,41,active
+Cayman Islands,KY,CYM,,42,active
+Central African Republic,CF,CAF,,43,active
+Chad,TD,TCD,,44,active
+Chile,CL,CHL,,45,active
+China,CN,CHN,,46,active
+Christmas Island,CX,CXR,,47,active
+Cocos (Keeling) Islands,CC,CCK,,48,active
+Colombia,CO,COL,,49,active
+Comoros,KM,COM,,50,active
+Congo,CG,COG,,51,active
+Cook Islands,CK,COK,,53,active
+Costa Rica,CR,CRI,,54,active
+Cote D'Ivoire,CI,CIV,,55,active
+Croatia,HR,HRV,EU,56,active
+Cuba,CU,CUB,,57,active
+Cyprus,CY,CYP,EU,59,active
+Czech Republic,CZ,CZE,EU,60,active
+Denmark,DK,DNK,EU,61,active
+Djibouti,DJ,DJI,,62,active
+Dominica,DM,DMA,,63,active
+Dominican Republic,DO,DOM,,64,active
+East Timor,TP,TMP,,65,active
+Ecuador,EC,ECU,,66,active
+Egypt,EG,EGY,,67,active
+El Salvador,SV,SLV,,68,active
+Equatorial Guinea,GQ,GNQ,,69,active
+Eritrea,ER,ERI,,70,active
+Estonia,EE,EST,EU,71,active
+Ethiopia,ET,ETH,,72,active
+Falkland Islands (Malvinas),FK,FLK,,73,active
+Faroe Islands,FO,FRO,,74,active
+Fiji,FJ,FJI,,75,active
+Finland,FI,FIN,EU,76,active
+France,FR,FRA,EU,77,active
+"France, Metropolitan",FX,FXX,,78,active
+French Guiana,GF,GUF,,79,active
+French Polynesia,PF,PYF,,80,active
+French Southern Territories,TF,ATF,,81,active
+Gabon,GA,GAB,,82,active
+Gambia,GM,GMB,,83,active
+Germany,DE,DEU,EU,85,active
+Ghana,GH,GHA,,86,active
+Gibraltar,GI,GIB,EU,87,active
+Greece,GR,GRC,EU,88,active
+Greenland,GL,GRL,,89,active
+Grenada,GD,GRD,,90,active
+Guadeloupe,GP,GLP,,91,active
+Guatemala,GT,GTM,,92,active
+Guinea,GN,GIN,,94,active
+Guinea-bissau,GW,GNB,,95,active
+Guyana,GY,GUY,,96,active
+Haiti,HT,HTI,,97,active
+Heard Island and McDonald Islands,HM,HMD,,98,active
+Honduras,HN,HND,,99,active
+Hong Kong,HK,HKG,,100,active
+Hungary,HU,HUN,EU,101,active
+Iceland,IS,ISL,,102,active
+India,IN,IND,,103,active
+Indonesia,ID,IDN,,104,active
+Iran (Islamic Republic of),IR,IRN,,105,active
+Iraq,IQ,IRQ,,106,active
+Ireland,IE,IRL,EU,107,active
+Israel,IL,ISR,,109,active
+Italy,IT,ITA,EU,110,active
+Jamaica,JM,JAM,,111,active
+Japan,JP,JPN,,112,active
+Jordan,JO,JOR,,114,active
+Kazakhstan,KZ,KAZ,,115,active
+Kenya,KE,KEN,,116,active
+Kiribati,KI,KIR,,117,active
+North Korea,KP,PRK,,165,active
+South Korea,KR,KOR,,205,active
+Kuwait,KW,KWT,,118,active
+Kyrgyzstan,KG,KGZ,,119,active
+Lao People's Democratic Republic,LA,LAO,,120,active
+Latvia,LV,LVA,EU,121,active
+Lebanon,LB,LBN,,122,active
+Lesotho,LS,LSO,,123,active
+Liberia,LR,LBR,,124,active
+Libya,LY,LBY,,125,active
+Liechtenstein,LI,LIE,,126,active
+Lithuania,LT,LTU,EU,127,active
+Luxembourg,LU,LUX,EU,128,active
+Macau,MO,MAC,,130,active
+Macedonia,MK,MKD,,131,active
+Madagascar,MG,MDG,,132,active
+Malawi,MW,MWI,,133,active
+Malaysia,MY,MYS,,134,active
+Maldives,MV,MDV,,135,active
+Mali,ML,MLI,,136,active
+Malta,MT,MLT,EU,137,active
+Martinique,MQ,MTQ,,139,active
+Mauritania,MR,MRT,,140,active
+Mauritius,MU,MUS,,141,active
+Mayotte,YT,MYT,,142,active
+Mexico,MX,MEX,,143,active
+"Micronesia, Federated States of",FM,FSM,,144,active
+"Moldova, Republic of",MD,MDA,,145,active
+Monaco,MC,MCO,EU,146,active
+Mongolia,MN,MNG,,147,active
+Montserrat,MS,MSR,,149,active
+Morocco,MA,MAR,,150,active
+Mozambique,MZ,MOZ,,151,active
+Myanmar,MM,MMR,,152,active
+Namibia,NA,NAM,,153,active
+Nauru,NR,NRU,,154,active
+Nepal,NP,NPL,,155,active
+Netherlands,NL,NLD,EU,156,active
+Netherlands Antilles,AN,ANT,,157,active
+New Caledonia,NC,NCL,,158,active
+New Zealand,NZ,NZL,,159,active
+Nicaragua,NI,NIC,,160,active
+Niger,NE,NER,,161,active
+Nigeria,NG,NGA,,162,active
+Niue,NU,NIU,,163,active
+Norfolk Island,NF,NFK,,164,active
+Norway,NO,NOR,,167,active
+Oman,OM,OMN,,168,active
+Pakistan,PK,PAK,,169,active
+Panama,PA,PAN,,171,active
+Papua New Guinea,PG,PNG,,172,active
+Paraguay,PY,PRY,,173,active
+Peru,PE,PER,,174,active
+Philippines,PH,PHL,,175,active
+Pitcairn,PN,PCN,,176,active
+Poland,PL,POL,EU,177,active
+Portugal,PT,PRT,EU,178,active
+Qatar,QA,QAT,,179,active
+Reunion,RE,REU,,180,active
+Romania,RO,ROM,EU,181,active
+Russian Federation,RU,RUS,,182,active
+Rwanda,RW,RWA,,183,active
+Saint Kitts and Nevis,KN,KNA,,185,active
+Saint Lucia,LC,LCA,,186,active
+Saint Vincent and the Grenadines,VC,VCT,,189,active
+Samoa,WS,WSM,,190,active
+San Marino,SM,SMR,,191,active
+Sao Tome and Principe,ST,STP,,192,active
+Saudi Arabia,SA,SAU,,193,active
+Senegal,SN,SEN,,194,active
+Seychelles,SC,SYC,,196,active
+Sierra Leone,SL,SLE,,197,active
+Singapore,SG,SGP,,198,active
+Slovakia,SK,SVK,,199,active
+Slovenia,SI,SVN,EU,200,active
+Solomon Islands,SB,SLB,,201,active
+Somalia,SO,SOM,,202,active
+South Africa,ZA,ZAF,,203,active
+South Georgia and the South Sandwich Islands,GS,SGS,,204,active
+Spain,ES,ESP,EU,207,active
+Sri Lanka,LK,LKA,,208,active
+St. Helena,SH,SHN,,209,active
+St. Pierre and Miquelon,PM,SPM,,210,active
+Sudan,SD,SDN,,211,active
+Suriname,SR,SUR,,212,active
+Svalbard and Jan Mayen Islands,SJ,SJM,,213,active
+Swaziland,SZ,SWZ,,214,active
+Sweden,SE,SWE,EU,215,active
+Switzerland,CH,CHE,,216,active
+Syrian Arab Republic,SY,SYR,,217,active
+Taiwan,TW,TWN,,218,active
+Tajikistan,TJ,TJK,,219,active
+"Tanzania, United Republic of",TZ,TZA,,220,active
+Thailand,TH,THA,,221,active
+Togo,TG,TGO,,223,active
+Tokelau,TK,TKL,,224,active
+Tonga,TO,TON,,225,active
+Trinidad and Tobago,TT,TTO,,226,active
+Tunisia,TN,TUN,,227,active
+Türkiye,TR,TUR,,228,active
+Turkmenistan,TM,TKM,,229,active
+Turks and Caicos Islands,TC,TCA,,230,active
+Tuvalu,TV,TUV,,231,active
+Uganda,UG,UGA,,232,active
+Ukraine,UA,UKR,,233,active
+United Arab Emirates,AE,ARE,,234,active
+United Kingdom,GB,GBR,,235,active
+United States,US,USA,,1,active
+United States Minor Outlying Islands,UM,UMI,,236,active
+Uruguay,UY,URY,,237,active
+Uzbekistan,UZ,UZB,,238,active
+Vanuatu,VU,VUT,,239,active
+Vatican City State (Holy See),VA,VAT,,240,active
+Venezuela,VE,VEN,,241,active
+Vietnam,VN,VNM,,242,active
+Virgin Islands (British),VG,VGB,,243,active
+Virgin Islands (U.S.),VI,VIR,,244,active
+Wallis and Futuna Islands,WF,WLF,,245,active
+Western Sahara,EH,ESH,,246,active
+Yemen,YE,YEM,,247,active
+Yugoslavia,YU,YUG,,248,active
+Zaire,ZR,ZAR,,249,active
+Zambia,ZM,ZMB,,250,active
+Zimbabwe,ZW,ZWE,,251,active
+Serbia,RS,SRB,,195,active
+Aland Islands,AX,ALA,,3,active
+"Bonaire, Sint Eustatius and Saba",BQ,BES,,28,active
+Congo (Democratic Republic of the),CD,COD,,52,active
+Curacao,CW,CUW,,58,active
+Georgia,GE,GEO,,84,active
+Guernsey,GG,GGY,,93,active
+Isle of Man,IM,IMN,,108,active
+Jersey,JE,JEY,,113,active
+Macao,MO,MAC,,129,active
+Marshall Islands,MH,MHL,,138,active
+Montenegro,ME,MNE,,148,active
+Northern Mariana Islands,MP,MNP,,166,active
+"Palestine, State of",PS,PSE,,170,active
+Saint Barthelemy,BL,BLM,,184,active
+Saint Martin (French),MF,MAF,,188,active
+Saint Maarten (Dutch),SX,SXM,,187,active
+South Sudan,SS,SSD,,206,active
+Timor-Leste,TL,TLS,,222,active
+Canary Islands,IC,ICA,,40,active
